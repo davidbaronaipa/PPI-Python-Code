@@ -58,9 +58,9 @@ def coefficients_elastic_net(
     """
     input_matrix = data_var_select.iloc[
         :, candidate_feature_first_col : candidate_feature_last_col + 1
-    ].values
-    target_vector = data_var_select[y].values
-    w = data_var_select[weight].values
+    ].values.astype(float)
+    target_vector = data_var_select[y].values.astype(float)
+    w = data_var_select[weight].values.astype(float)
 
     model = GeneralizedLinearRegressorCV(
         family="binomial",

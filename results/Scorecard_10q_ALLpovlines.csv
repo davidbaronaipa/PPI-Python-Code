@@ -1,0 +1,15 @@
+,stable_coef_names,poor_npl1,poor_150npl1,poor_200npl1,poor_2017_685,poor_bottom_20,poor_bottom_40,poor_bottom_60,poor_bottom_80
+0,region1,2,12,5,2,8,20,12,6
+1,region2,3,4,0,10,2,3,2,5
+2,region3,0,0,3,8,6,16,4,6
+3,floor_material2,15,8,3,2,8,2,2,8
+4,own_dwelling1,9,5,10,10,12,5,7,6
+5,plancha_electrica1,6,3,7,0,2,6,5,3
+6,automovil1,10,11,8,16,0,8,9,10
+7,worked_lw1,12,5,8,5,9,3,12,13
+8,num_children1,19,29,26,24,26,33,27,29
+9,num_children2,13,16,10,8,20,17,12,23
+10,num_children3,14,5,14,17,4,3,8,14
+11,any_highest_edu_ob2,16,13,18,5,21,13,13,13
+12,any_worked_lw1,1,8,8,14,7,0,0,0
+13,any_written_contract1,9,6,7,15,7,10,13,11
